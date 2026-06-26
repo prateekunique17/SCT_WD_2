@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="brand">STOPWATCH</header>
+
+      <section class="display" aria-live="polite">
+        <span id="time">00:00<span class="ms">.00</span></span>
+      </section>
+
+      <section class="controls">
+        <button id="lapBtn" class="btn btn-ghost" disabled>Lap</button>
+        <button id="toggleBtn" class="btn btn-primary">Start</button>
+        <button id="resetBtn" class="btn btn-ghost" disabled>Reset</button>
+      </section>
+
+      <section class="laps-wrap">
+        <div class="laps-header">
+          <span>Lap</span>
+          <span>Split</span>
+          <span>Total</span>
+        </div>
+        <ol id="laps" class="laps"></ol>
+        <p id="emptyHint" class="empty-hint">No laps yet. Press <kbd>L</kbd> while running.</p>
+      </section>
+
+      <footer class="hint">
+        <span><kbd>Space</kbd> start / pause</span>
+        <span><kbd>L</kbd> lap</span>
+        <span><kbd>Esc</kbd> reset</span>
+      </footer>
+      <footer>
+        <span style="display: flex; justify-content: center;"><b>Made By Prateek kumar</b></span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
